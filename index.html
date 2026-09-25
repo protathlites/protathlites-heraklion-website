@@ -3192,6 +3192,86 @@ border-radius: 50%;
           font-size: 21px;
         }
       }
+
+      /* Clear visual hierarchy for sponsorship levels */
+      #official-supporters { background: linear-gradient(180deg, rgba(220,38,38,.045), rgba(255,255,255,0)); }
+      #official-supporters .section-head .eyebrow,
+      #official-supporters .sponsor-level-title { color:#c71920 !important; }
+      #official-supporters .section-head h2 { color:#a90f17; }
+      #official-supporters .sponsor-official { border:3px solid rgba(199,25,32,.32); border-top:7px solid #c71920; }
+      #official-supporters .sponsor-official h3 { color:#c71920; }
+
+      #member-benefits { background: linear-gradient(180deg, rgba(26,113,170,.055), rgba(255,255,255,0)); }
+      #member-benefits .section-head .eyebrow { color:#2389c9 !important; }
+      #member-benefits .section-head h2,
+      #member-benefits h3 { color:#145a86; }
+      #member-benefits .contact-panel { border-top:4px solid #2389c9; }
+      #member-benefits a { color:#145a86 !important; }
+
+      /* Sponsor hierarchy: Major > Official Supporter > Member Benefits */
+      .sponsor-card { display:flex; align-items:flex-start; gap:36px; }
+      .sponsor-major .sponsor-logo { max-width:760px; }
+
+      /* Official Supporter: strong red identity + portrait card on the left */
+      .sponsor-official {
+        padding: clamp(28px, 4vw, 48px);
+        border: 3px solid rgba(199,25,32,.32);
+        border-top: 7px solid #c71920;
+        box-shadow: 0 20px 48px rgba(18,24,34,.14);
+      }
+      .sponsor-official h3 { color:#c71920; }
+
+      .official-sponsor-visual {
+        flex: 0 0 350px;
+        width: 350px;
+      }
+      .official-sponsor-frame {
+        width: 100%;
+        box-sizing: border-box;
+        border: 4px solid #c71920;
+        border-radius: 18px;
+        padding: 10px;
+        background: #fff;
+      }
+      .official-sponsor-frame img {
+        display:block;
+        width:100%;
+        height:auto;
+        border-radius:10px;
+      }
+      .official-sponsor-copy {
+        flex: 1 1 420px;
+        min-width: 0;
+      }
+
+      .sponsor-level-title {
+        display:inline-flex;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:4px;
+        line-height:1.15;
+      }
+      .sponsor-season {
+        display:block;
+        width:100%;
+        text-align:center;
+        letter-spacing:.14em;
+      }
+
+      #member-benefits .contact-panel {
+        padding: clamp(20px, 3vw, 30px);
+        box-shadow: 0 10px 24px rgba(18,24,34,.08);
+      }
+      #member-benefits .member-benefit-logo { max-width:300px !important; }
+
+      @media (max-width: 800px) {
+        .sponsor-card { display:block; }
+        .official-sponsor-visual {
+          width: min(100%, 350px);
+          margin: 0 auto 24px;
+        }
+        #member-benefits .member-benefit-logo { max-width:280px !important; }
+      }
     </style>
     <style>
       /* Final photo integrity: every image is shown whole, never cropped */
@@ -9246,17 +9326,19 @@ border-radius: 50%;
       </div>
     </div>
 
-    <article class="contact-panel" style="align-items:center; gap:32px;">
-      <div style="flex:0 1 520px; width:100%;">
-        <img
-          src="assets/airfrost-horizontal.png"
-          alt="AIRFROST – ΑΓΓΕΛΑΚΗΣ ΒΑΣΙΛΗΣ Ε.Ε."
-          style="display:block; width:100%; max-width:520px; height:auto; margin:0 auto; border-radius:14px;"
-          loading="lazy"
-        >
+    <article class="contact-panel sponsor-card sponsor-official">
+      <div class="official-sponsor-visual">
+        <div class="official-sponsor-frame">
+          <img
+            src="assets/airfrost-card.png"
+            alt="AIRFROST – ΑΓΓΕΛΑΚΗΣ ΒΑΣΙΛΗΣ Ε.Ε."
+            width="510" height="720"
+            loading="lazy" decoding="async"
+          >
+        </div>
       </div>
-      <div style="flex:1 1 420px;">
-        <span class="eyebrow">ΕΠΙΣΗΜΟΣ ΥΠΟΣΤΗΡΙΚΤΗΣ 2026–2027</span>
+      <div class="official-sponsor-copy">
+        <span class="eyebrow sponsor-level-title">ΕΠΙΣΗΜΟΣ ΥΠΟΣΤΗΡΙΚΤΗΣ<span class="sponsor-season">2026–2027</span></span>
         <h3>AIRFROST – ΑΓΓΕΛΑΚΗΣ ΒΑΣΙΛΗΣ Ε.Ε.</h3>
         <p>
           Η AIRFROST – ΑΓΓΕΛΑΚΗΣ ΒΑΣΙΛΗΣ Ε.Ε. εξειδικεύεται στον εξοπλισμό καταστημάτων,
@@ -9290,7 +9372,7 @@ border-radius: 50%;
     <div class="contact-panel">
       <div>
         
-<img src="assets/sports-division-logo.png" alt="Sports Division" style="display:block; width:100%; max-width:430px; height:auto; margin:0 auto 25px;">
+<img src="assets/sports-division-logo.png" alt="Sports Division" class="member-benefit-logo" style="display:block; width:100%; height:auto; margin:0 auto 25px;">
         
 
 <h3>20% ΕΚΠΤΩΣΗ ΓΙΑ ΤΑ ΜΕΛΗ ΜΑΣ</h3>
