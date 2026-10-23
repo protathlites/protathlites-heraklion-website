@@ -3463,6 +3463,84 @@ border-radius: 50%;
         font-weight: 800;
         margin-bottom: 12px;
       }
+
+      /* Scientific support — physiotherapy partner */
+      .science-partner {
+        margin-top: 28px;
+        display: grid;
+        grid-template-columns: minmax(250px, 340px) 1fr;
+        gap: 28px;
+        align-items: start;
+        background: linear-gradient(145deg, #ffffff, #f6fbfc);
+        border: 1px solid rgba(22, 176, 188, .28);
+        border-left: 6px solid #16b0bc;
+        border-radius: 24px;
+        padding: clamp(20px, 3vw, 30px);
+        box-shadow: 0 14px 32px rgba(18, 24, 34, .10);
+      }
+      .science-partner-photo {
+        border-radius: 20px;
+        overflow: hidden;
+        background: #eef7f8;
+        box-shadow: 0 12px 26px rgba(18, 24, 34, .12);
+      }
+      .science-partner-photo img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .science-partner-copy h3 {
+        margin: 0 0 6px;
+        color: #0f8f99;
+      }
+      .science-partner-role {
+        display: block;
+        margin-bottom: 14px;
+        color: #28384a;
+        font-weight: 800;
+      }
+      .science-partner-copy p {
+        color: var(--muted);
+        line-height: 1.75;
+      }
+      .science-partner-card {
+        display: block;
+        margin-top: 18px;
+        border: 1px solid rgba(22, 176, 188, .24);
+        border-radius: 16px;
+        overflow: hidden;
+        background: #fff;
+      }
+      .science-partner-card img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .science-partner-contact {
+        margin-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        font-weight: 700;
+        font-size: .9rem;
+      }
+      .science-partner-contact a {
+        color: #0f7580;
+        text-decoration: none;
+      }
+      .science-partner-contact a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 760px) {
+        .science-partner {
+          grid-template-columns: 1fr;
+        }
+        .science-partner-photo {
+          max-width: 360px;
+          margin: 0 auto;
+        }
+      }
+
       @media (max-width: 760px) {
         .rich-gallery {
           columns: 1;
@@ -9168,6 +9246,62 @@ border-radius: 50%;
               </p>
             </article>
           </div>
+
+
+          <article class="science-partner">
+            <div class="science-partner-photo">
+              <img
+                src="assets/science-papoutsakis-portrait.webp"
+                alt="Κώστας Παπουτσάκης — επιστημονικός συνεργάτης φυσικοθεραπείας"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1200"
+              />
+            </div>
+            <div class="science-partner-copy">
+              <h3>Φυσικοθεραπευτήριο Παπουτσάκης Κώστας</h3>
+              <span class="science-partner-role">Φυσικοθεραπεία • Πρόληψη • Αποκατάσταση</span>
+              <p>
+                Ο Α.Ο. ΠΡΩΤΑΘΛΗΤΕΣ ΗΡΑΚΛΕΙΟΥ ξεκινά συνεργασία με το
+                <strong>Φυσικοθεραπευτήριο Παπουτσάκης Κώστας</strong>,
+                ενισχύοντας ακόμη περισσότερο την επιστημονική υποστήριξη των
+                αθλητών του.
+              </p>
+              <p>
+                Στο πλαίσιο της συνεργασίας, το Φυσικοθεραπευτήριο θα έχει την
+                επιστημονική επιμέλεια και υποστήριξη σε θέματα
+                <strong>πρόληψης τραυματισμών, φυσικοθεραπευτικής φροντίδας και
+                αποκατάστασης των αθλητών μας</strong>, συμβάλλοντας στην ασφαλή
+                επιστροφή τους στην προπονητική και αγωνιστική δραστηριότητα.
+              </p>
+              <p>
+                Η συνεργασία εντάσσεται στη συνολική φιλοσοφία του Συλλόγου μας
+                για υπεύθυνη και ολοκληρωμένη υποστήριξη των αθλητών, με
+                προτεραιότητα την υγεία, την πρόληψη και τη σωστή διαχείριση των
+                αναγκών τους.
+              </p>
+
+              <a class="science-partner-card" href="assets/science-papoutsakis-card.webp" rel="noopener" target="_blank">
+                <img
+                  src="assets/science-papoutsakis-card.webp"
+                  alt="Στοιχεία επικοινωνίας Φυσικοθεραπευτηρίου Παπουτσάκης Κώστας"
+                  loading="lazy"
+                  decoding="async"
+                  width="1050"
+                  height="600"
+                />
+              </a>
+
+              <div class="science-partner-contact">
+                <span>Ανθίμου Γαζή 3, Ηράκλειο</span>
+                <a href="tel:+302810318832">2810 318832</a>
+                <a href="tel:+306947770427">6947 770427</a>
+                <a href="mailto:info@kpapoutsakis.gr">info@kpapoutsakis.gr</a>
+                <a href="https://www.kpapoutsakis.gr" rel="noopener" target="_blank">www.kpapoutsakis.gr</a>
+              </div>
+            </div>
+          </article>
 
           <div class="science-small-gallery">
             <figure><a class="photo-link" href="assets/science-aquanex-02.jpg" rel="noopener" target="_blank"><img alt="Καταγραφή δύναμης με το σύστημα Aquanex" loading="lazy" src="assets/science-aquanex-02.jpg" /></a><figcaption>Δεδομένα που μετατρέπουν κάθε κίνηση σε γνώση.</figcaption></figure>
