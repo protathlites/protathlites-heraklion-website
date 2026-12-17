@@ -57,7 +57,7 @@
         box-sizing: border-box;
       }
       html {
-        scroll-behavior: smooth;
+        scroll-behavior: auto;
       }
       body {
         margin: 0;
@@ -10010,5 +10010,34 @@ border-radius: 50%;
       aria-label="Επιστροφή στις ενότητες"
       >↑ ΕΝΟΤΗΤΕΣ</a
     >
+    <script>
+      // Keep direct section links aligned after initial layout changes.
+      (function () {
+        function alignSection() {
+          var id;
+          try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+          var target = document.getElementById(id);
+          if (target) target.scrollIntoView({block: "start", behavior: "instant"});
+        }
+        var initialHash = location.hash;
+        var userMoved = false;
+        ["wheel", "touchstart", "pointerdown", "keydown"].forEach(function (name) {
+          window.addEventListener(name, function () { userMoved = true; }, {passive: true});
+        });
+        window.addEventListener("load", function () {
+          if (!userMoved && initialHash && location.hash === initialHash) {
+            requestAnimationFrame(alignSection);
+          }
+        });
+        window.addEventListener("hashchange", function () {
+          requestAnimationFrame(alignSection);
+        });
+        document.addEventListener("click", function (event) {
+          var link = event.target.closest("a[href^='#']");
+          if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          if (link.hash === location.hash) requestAnimationFrame(alignSection);
+        });
+      })();
+    </script>
   </body>
 </html>
